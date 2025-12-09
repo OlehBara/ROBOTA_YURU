@@ -1,0 +1,55 @@
+[
+  {
+    "id": 1,
+    "brand": "DreamCloud",
+    "logo": "images/Bla1.png",
+    "productImage": "images/Bla2.png",
+    "score": 9.9,
+    "badge": "Best Overall",
+    "title": "FLASH Sale | Up To 50% OFF + Gifts!",
+    "subtitle": "Hybrid memory with long lasting support",
+    "features": [
+      "Luxury hybrid construction",
+      "365-Night Sleep trial & free Shipping",
+      "Lifetime warranty",
+      "As low as 0% financing with Affirm"
+    ],
+    "fullReviewUrl": "#",
+    "priceCheckUrl": "#"
+  },
+  {
+    "id": 2,
+    "brand": "Nectar",
+    "logo": "images/Bla3.png",
+    "productImage": "images/Bla4.png",
+    "score": 9.7,
+    "badge": "Best Value",
+    "title": "Spring Savings | Up to 50% OFF!",
+    "subtitle": "Award-Winning Comfort",
+    "features": [
+      "Great value memory foam mattress",
+      "365-Night Home Trial",
+      "Free Shipping",
+      "Forever warranty"
+    ],
+    "fullReviewUrl": "#",
+    "priceCheckUrl": "#"
+  },
+  {
+    "id": 3,
+    "brand": "Saatva",
+    "logo": "images/Bla5.png",
+    "productImage": "images/Bla6.png",
+    "score": 9.5,
+    "badge": "Best Luxury",
+    "title": "Limited Sale | Up To $300 OFF",
+    "subtitle": "America's best-selling online luxury innerspring",
+    "features": [
+      "365-night home trial",
+      "Lifetime warranty",
+      "Free white glove delivery"
+    ],
+    "fullReviewUrl": "#",
+    "priceCheckUrl": "#"
+  }
+]
